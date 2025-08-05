@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/2db30e9cdf.js" crossorigin="anonymous"></script>
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-inverse">
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <a href="#" class="navbar-brand"><span class="glyphicon glyphicon-tags "></span > TIENDA DE LAS MEJORES MANUALIDADES</a>
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu-principal">
+            <span class="sr-only">Menú</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span> 
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="nav navbar-nav navbar-right visible2">
+            <li><a href="#"><span class="glyphicon glyphicon-shopping-cart"></span> Mi Cesta</a></li>
+            <li><a href="#">Salir</a></li>
+          </ul>
+
+          <form class="navbar-form navbar-right" role="search">
+            <div class="input-group">
+              <input type="text" class="form-control" placeholder="Buscar...">
+              <span class="input-group-btn">
+                <button class="btn btn-default" type="submit">Buscar</button>
+              </span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div class="banner">
+      <img src="https://img.freepik.com/vector-gratis/paquete-personajes-navidad-dibujo-animado_23-2147979635.jpg" alt="Banner">
+    </div>
+
+    
+
+    <nav class="navbar navbar-inverse banner-navbar">
+      <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="nav navbar-nav text-center">
+            <li><a href="#">Registrarse</a></li>
+            <li><a href="#">Iniciar Sesión</a></li>
+            <li><a href="#">Mujer</a></li>
+            <li><a href="#">Hombre</a></li>
+            <li><a href="#">Accesorios</a></li>
+            <li><a href="#">Niños</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<div id="contenedorSlider">
+  <img id="imagen" src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/80ee8b69-4e73-4eae-b013-0e4c0a7b20da.__CR0,0,970,600_PT0_SX970_V1___.jpg" alt="Pop Star">
+  
+  <div class="botonRetroceder" onclick="restar(); cambiarContenido();">
+    <i class="fa-solid fa-backward"></i>
+  </div>
+  
+  <div class="contenedorTitulos">
+    <h2 class="subtitulo">DECORACIONES NAVIDEÑAS</h2>
+    <h1 id="titulo">Janeth Camacho</h1>
+  </div>
+  
+  <div class="botonAvanzar" onclick="sumar(); cambiarContenido();">
+    <i class="fa-solid fa-forward"></i>
+  </div> 
+</div>
+
+
+
+  <main class="container cuerpo">
+    <div class="row">
+      <aside class="col-sm-4 col-md-3 hidden-xs">
+        <br>
+        <div class="panel panel-primary">
+          <div class="panel-heading">Categorías</div>
+          <ul class="list-group">
+            <li class="list-group-item"><a href="#"><strong> Manualidades en algodon (165)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Manualidades en tabla (100)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Manualidades combinadas (54)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Manualidades navideñas (87)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Manualidades escolares (45)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Manualidades recicladas (122)</strong></a></li>
+          </ul>
+          
+          <div class="panel-heading">Materiales</div>
+          <ul class="list-group">
+            <li class="list-group-item"><a href="#"><strong> Algodon (1000)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Moldes (100)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Moños (54)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Demas Accesorios (500)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Pinturas (120)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Fieltro (230)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Cintas (310)</strong></a></li>
+            <li class="list-group-item"><a href="#"><strong> Lentejuelas (95)</strong></a></li>
+          </ul>
+          
+        </div>
+      </aside>
+
+      <section class="col-sm-8 col-md-9">
+
+        <div class="row oferta1">
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/1.jpg" alt="Papa Noel decorativo" />
+              <div class="caption">
+                <h3>Papa Noel Decorativo</h3>
+                <del>Antes: $40.920</del>
+                <p>Ahora: $33.810</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/2.jpg" alt="Osos Polares" />
+              <div class="caption">
+                <h3>Osos Polares</h3>
+                <del>Antes: $15.320</del>
+                <p>Ahora: $10.150</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/3.jpg" alt="Combinacion" />
+              <div class="caption">
+                <h3>Combinación Navideña</h3>
+                <del>Antes: $60.000</del>
+                <p>Ahora: $42.000</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/4.jpg" alt="Pareja de Casados" />
+              <div class="caption">
+                <h3>Pareja de Casados</h3>
+                <del>Antes: $140.020</del>
+                <p>Ahora: $92.510</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/5.jpg" alt="Pareja de Renos" />
+              <div class="caption">
+                <h3>Pareja de Renos</h3>
+                <del>Antes: $110.010</del>
+                <p>Ahora: $74.320</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/6.jpg" alt="Pareja de Renos cafes" />
+              <div class="caption">
+                <h3>Pareja de Renos cafes</h3>
+                <del>Antes: $210.000</del>
+                <p>Ahora: $180.000</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/7.jpg" alt="Pareja de osos de pie" />
+              <div class="caption">
+                <h3>Pareja de Osos de pie</h3>
+                <del>Antes: $68.550</del>
+                <p>Ahora: $60.100</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/8.jpeg" alt="Decoracion para Puertas" />
+              <div class="caption">
+                <h3>Decoracion para Puertas</h3>
+                <del>Antes: $80.920</del>
+                <p>Ahora: $73.810</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/9.png" alt="Muñecos de Felpa" />
+              <div class="caption">
+                <h3>Muñecos de Felpa</h3>
+                <del>Antes: $140.920</del>
+                <p>Ahora: $133.810</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/10.jpg" alt="Muñecos De Santa Claus" />
+              <div class="caption">
+                <h3>Muñeco De Santa Claus</h3>
+                <del>Antes: $380.920</del>
+                <p>Ahora: $273.810</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/11.jpeg" alt="Lampara Decorada" />
+              <div class="caption">
+                <h3>Lampara Decorada</h3>
+                <del>Antes: $280.920</del>
+                <p>Ahora: $173.810</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3">
+            <div class="thumbnail">
+              <img src="imagenes/12.jpeg" alt="Bola Magica" />
+              <div class="caption">
+                <h3>Bola Magica</h3>
+                <del>Antes: $580.120</del>
+                <p>Ahora: $523.000</p>
+                <a href="#" class="btn btn-warning">Ver más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+      
+
+        <nav class="text-center paginacion">
+          <ul class="pagination">
+            <li><a href="#">«</a></li>
+            <li><a href="#">1</a></li>
+            <li class="active"><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+            <li><a href="#">»</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <ul>
+            <li><h3><a href="#">SHOP</a></h3></li>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Tienda Física</a></li>
+            <li><a href="#">Políticas de Devolución</a></li>
+            <li><a href="#">Condiciones de Venta</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <ul>
+            <li><h3><a href="#">Mi Cuenta</a></h3></li>
+            <li><a href="#">Mis Pedidos</a></li>
+            <li><a href="#">Mis Datos</a></li>
+            <li><a href="#">Mi Lista de Deseos</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <ul>
+            <li><h3><a href="#">Contactos</a></h3></li>
+            <li><a href="#">Teléfono</a></li>
+            <li><a href="#">Dirección</a></li>
+            <li><a href="#">Correo</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center redes-sociales">
+        <a href="#"><img src="http://1.bp.blogspot.com/-PrByV4NBlSs/UiXnD1FEFnI/AAAAAAAABws/dUhvcAdYRiY/s1600/Facebook+alt+1.png" width="32" /></a>
+        <a href="#"><img src="http://3.bp.blogspot.com/-fnL839vxuao/UiXnFfyN17I/AAAAAAAABxc/VvcXJlZ65Ko/s1600/Google%252B+alt.png" width="32" /></a>
+        <a href="#"><img src="http://3.bp.blogspot.com/-wlwaJJG-eOY/UiXnHS2jLsI/AAAAAAAAByQ/I2tLyZDLNL4/s1600/Twitter+NEW.png" width="32" /></a>
+        <a href="#"><img src="http://1.bp.blogspot.com/-XzfTlSQVRyU/UiYMDc6J65I/AAAAAAAAB9E/mT46uPMTW6k/s1600/instagram.png" width="32" /></a>
+      </div>
+    </div>
+    <div class="derechos text-center">
+      <h4>© 2025 SHOP. Todos los derechos reservados</h4>
+    </div>
+  </footer>
+  <script src="script.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
