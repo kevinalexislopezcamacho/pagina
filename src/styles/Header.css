@@ -1,0 +1,46 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #3c0202;
+}
+
+.header .logo img {
+  height: 50px;
+}
+
+.header .nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.header .nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.header .nav a:hover {
+  color: #ffcc00;
+}
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 20px;
+  color: antiquewhite;
+}
+
+.usuario span {
+  font-weight: bold;
+}
+
+.foto-usuario {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+}
