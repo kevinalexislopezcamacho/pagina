@@ -1,10 +1,11 @@
 .formulario-container {
-  background: #f8edeb;
+  background: #f8edeb; 
   padding: 30px;
   border-radius: 15px;
   width: 350px;
   text-align: center;
   box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  color: #000; 
 }
 
 .formulario-container h2 {
@@ -18,10 +19,16 @@ form {
   gap: 15px;
 }
 
-input {
+input, select, textarea {
   padding: 10px;
   border-radius: 8px;
   border: 1px solid #ccc;
+  background: #fff;
+  color: #000;
+}
+
+textarea {
+  resize: none;
 }
 
 .btn-enviar {
@@ -37,12 +44,29 @@ input {
 .btn-enviar:hover {
   background: #21867a;
 }
-select, textarea {
-  padding: 10px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+
+/* 🌙 Modo Oscuro */
+body.dark .formulario-container {
+  background: #2a2a2a; 
+  color: #f8f8f8; 
 }
 
-textarea {
-  resize: none;
+body.dark .formulario-container h2 {
+  color: #ff6b6b; 
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background: #3a3a3a; 
+  border: 1px solid #555;
+  color: #fff;
+}
+
+body.dark .btn-enviar {
+  background: #1b7a6e; 
+}
+
+body.dark .btn-enviar:hover {
+  background: #145f52;
 }

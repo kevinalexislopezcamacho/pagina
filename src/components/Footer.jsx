@@ -1,9 +1,11 @@
 import React from "react";
 import "../styles/Footer.css";
 
-function Footer() {
+function Footer({ darkMode }) {
   return (
-    <footer className="footer">
+    <footer
+      className={`footer ${darkMode ? "footer-dark" : "footer-light"}`}
+    >
       <div className="footer-info">
         <p>© 2025 Mi Tienda. Todos los derechos reservados.</p>
         <p>Desarrollado por <strong>Kevin López</strong></p>

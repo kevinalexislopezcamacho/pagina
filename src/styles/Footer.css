@@ -9,3 +9,14 @@
 .footer-info p {
   margin: 5px 0;
 }
+.footer-light {
+  background: #f1f1f1;
+  color: #222;
+  border-top: 1px solid #ccc;
+}
+
+.footer-dark {
+  background: #222;
+  color: white;
+  border-top: 1px solid #444;
+}

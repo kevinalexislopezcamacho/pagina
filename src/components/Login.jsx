@@ -1,27 +1,42 @@
 import { useState } from "react";
 
-export default function Login({ onLogin }) {
+export default function Login({ onLogin, logoutMsg }) {
   const [usuario, setUsuario] = useState("");
   const [clave, setClave] = useState("");
   const [mensaje, setMensaje] = useState("");
-  const [registrando, setRegistrando] = useState("");
+  const [registrando, setRegistrando] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Registrar usuario nuevo
+    const usuarios = JSON.parse(localStorage.getItem("Usuarios") || "[]");
+
     if (registrando) {
-      localStorage.setItem("usuario", JSON.stringify({ usuario, clave }));
+      const existe = usuarios.find((u) => u.usuario === usuario);
+      if (existe) {
+        setMensaje("Ese usuario ya existe, elija otro");
+        return;
+      }
+
+      usuarios.push({ usuario, clave });
+      localStorage.setItem("Usuarios", JSON.stringify(usuarios));
+
       setMensaje("Usuario registrado. Ya puede iniciar sesión");
       setRegistrando(false);
       setClave("");
       return;
     }
-    // Intento de login
-    const datos = JSON.parse(localStorage.getItem("usuario") || "null");
-    if (datos && datos.usuario === usuario && datos.clave === clave) {
-      localStorage.setItem("Sesión", "activa");
+
+    const encontrado = usuarios.find(
+      (u) => u.usuario === usuario && u.clave === clave
+    );
+
+    if (encontrado) {
+      const sesionActiva = { usuario: encontrado.usuario };
+      localStorage.setItem("Sesion", JSON.stringify(sesionActiva));
+
       setMensaje("Bienvenido al sitio web " + usuario);
-      onLogin?.();
+      // 👉 Pasamos el objeto del usuario al App
+      onLogin?.(sesionActiva);
     } else {
       setMensaje("Usuario o contraseña incorrecta");
     }
@@ -51,6 +66,10 @@ export default function Login({ onLogin }) {
         <h1 style={{ marginBottom: "1.5rem", color: "#333" }}>
           {registrando ? "Registro" : "Inicio sesión"}
         </h1>
+
+        {logoutMsg && (
+          <p style={{ marginBottom: "1rem", color: "green" }}>{logoutMsg}</p>
+        )}
 
         <form onSubmit={handleSubmit}>
           <input

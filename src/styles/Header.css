@@ -3,7 +3,6 @@
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  background-color: #3c0202;
 }
 
 .header .logo img {
@@ -18,19 +17,18 @@
 
 .header .nav a {
   text-decoration: none;
-  color: white;
   font-weight: bold;
 }
 
 .header .nav a:hover {
   color: #ffcc00;
 }
+
 .usuario {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-left: 20px;
-  color: antiquewhite;
 }
 
 .usuario span {
@@ -43,4 +41,59 @@
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid #ccc;
+}
+
+.btn-logout {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+/* 🎨 Modo Claro */
+.header-light {
+  background: #f9f9f9;
+  color: #222;
+}
+
+.header-light a {
+  color: #222;
+}
+
+.header-light .usuario {
+  color: #222;
+}
+
+.header-light .btn-logout {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.header-light .btn-logout:hover {
+  background-color: #c0392b;
+}
+
+.header-dark {
+  background: #222;
+  color: white;
+}
+
+.header-dark a {
+  color: white;
+}
+
+.header-dark .usuario {
+  color: white;
+}
+
+.header-dark .btn-logout {
+  background-color: #c0392b;
+  color: white;
+}
+
+.header-dark .btn-logout:hover {
+  background-color: #a93226;
 }

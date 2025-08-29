@@ -1,3 +1,4 @@
+/* ================= EXISTENTE ================= */
 .header {
   display: flex;
   justify-content: space-between;
@@ -77,6 +78,7 @@ button {
   padding: 10px;
   margin-top: 70px;
 }
+
 .formulario-toggle {
   display: flex;
   justify-content: center;
@@ -96,4 +98,161 @@ button {
 
 .btn-navidad:hover {
   background-color: #d62828;
+}
+
+/* ================= NUEVO ================= */
+
+/* Tema claro/oscuro */
+body.light {
+  background: #f8f9fa;
+  color: #222;
+}
+
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+body.light .header,
+body.light .footer {
+  background: #ffffff;
+  color: #222;
+}
+
+body.dark .header,
+body.dark .footer {
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+
+.theme-toggle {
+  display: flex;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.theme-toggle button {
+  background: #bd1616;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.theme-toggle button:hover {
+  background: #a10f0f;
+}
+
+/* ==== ToDo (Tareas) ==== */
+.todo-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  background: var(--todo-bg);
+  transition: all 0.3s ease;
+}
+
+body.light .todo-container {
+  --todo-bg: #ffffff;
+}
+
+body.dark .todo-container {
+  --todo-bg: #1e1e1e;
+}
+
+.todo-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.todo-container form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.todo-container form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.todo-container form button {
+  padding: 10px 15px;
+  background: #bd1616;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.todo-container form button:hover {
+  background: #a10f0f;
+}
+
+.lista-tarea {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.lista-tarea li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+body.light .lista-tarea li {
+  background: #f4f4f4;
+}
+
+body.dark .lista-tarea li {
+  background: #2a2a2a;
+}
+
+.lista-tarea span {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 1rem;
+}
+
+.lista-tarea span.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.lista-tarea button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: crimson;
+}
+
+.todo-container > button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #555;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.todo-container > button:hover {
+  background: #333;
 }
